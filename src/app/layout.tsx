@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     siteName: `${site.name} Portfolio`,
     images: [
       {
-        url: "/Website-overview.png",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: site.name,
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: site.name,
     description: site.tagline,
-    images: ["/Website-overview.png"],
+    images: ["/og-image.png"],
   },
   robots: { index: true, follow: true },
 };
