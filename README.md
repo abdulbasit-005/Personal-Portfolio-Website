@@ -64,4 +64,4 @@ Legacy `/projects` URLs redirect to `/work`.
 
 ## Contact
 
-[rajaabdulbasit@gmail.com](mailto:rajaabdulbasit@gmail.com)
+[rajaabdulbasit005@gmail.com](mailto:rajaabdulbasit005@gmail.com)

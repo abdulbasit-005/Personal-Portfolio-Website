@@ -116,7 +116,7 @@ export const projects: Project[] = [
     tools: ["FastAPI", "Next.js", "Google GenAI", "n8n", "Pydantic"],
     role: "Full-stack Developer",
     code: "https://github.com/Ghost-oo5/Google-flash2.0-exp-image-server",
-    demo: "https://automation.alphabase.co/agents/image-generator/generate-image",
+    demo: "",
     date: "2024",
     images: ["/placeholder/placeholder.png"],
     video: "/projects/AI-image-generator/AI-image-generator.mp4",
@@ -136,7 +136,7 @@ export const projects: Project[] = [
     tools: ["React", "Tailwind CSS"],
     role: "Full-Stack Developer",
     code: "https://github.com/Ghost-oo5/marketplace-juhuu-app",
-    demo: "https://marketplace-juhuu-app.vercel.app/",
+    demo: "",
     date: "2023",
     images: ["/projects/juhuu/marketplace-juhuu.png"],
     highlights: [

@@ -6,7 +6,7 @@ export const site = {
     "Full-stack developer crafting AI-native web products with clarity and precision.",
   positioning:
     "I’m a full-stack developer who likes building things that run fast and look clean.\n\nMy background started in digital design, which means I actually care about UI/UX and translating Figma files into smooth, responsive frontends. On the engineering side, I spend most of my time in the JavaScript ecosystem mostly building apps with TypeScript, Next.js, Node.js, and Prisma.\n\nAside from traditional web development, I’ve spent a lot of time lately working with n8n and LLMs, building custom automation pipelines that handle heavy lifting like automated content/image generation and event-driven workflows.\n\nWhether it’s building a secure product marketplace from scratch for a startup or setting up internal tools to save an engineering team hours of manual work, I focus on writing clean, maintainable code.\n\nMy daily tech stack: TypeScript, Next.js, React, Node.js, Express, Prisma, MySQL, Firebase, and n8n.",
-  email: "rajaabdulbasit@gmail.com",
+  email: "rajaabdulbasit005@gmail.com",
   phone: "+92 3175972977",
   location: "Islamabad, Pakistan",
   profileImage: "/pic3.jpg",
